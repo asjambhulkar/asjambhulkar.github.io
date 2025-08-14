@@ -1,0 +1,474 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Personal Portfolio - Achal Jambhulkar</title>
+  <link rel="icon" href="favicon.ico" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="main-background">
+    <video autoplay loop muted playsinline>
+      <source src="assets/videos/background.mp4" type="video/mp4" />
+    </video>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav">
+      <a class="logo" href="#home"><img src="assets/images/my-image.jpeg" alt="logo" /></a>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="menu-toggle" aria-label="menu">☰</button>
+      <div class="theme-switch">
+        <input type="checkbox" id="themeToggle" />
+        <label for="themeToggle" class="switch">
+          <span class="slider"></span>
+        </label>
+      </div>
+    </nav>
+  </header>
+
+  <main id="home" class="container">
+    <section class="hero">
+      <div class="hero-inner">
+        <img class="hero-photo" src="assets/images/my-image.jpeg" alt="profile" />
+        <h1>Achal Jambhulkar</h1>
+        <p class="role">Front-end Developer</p>
+        <p class="hero-desc">I build clean and modern web interfaces with HTML, CSS and JavaScript.</p>
+        <a class="cta resume-btn" id="resume-link-1" href='Achal-Jambhulkar-Resume.pdf'
+          download="Achal-Jambhulkar-Resume">RESUME</a>
+        <p id="downloadCount" class="download-count"></p>
+      </div>
+    </section>
+
+    <section id="about" class="panel about">
+      <div class="about-content">
+        <div class="about-text">
+          <h2>About Me</h2>
+          <h3 class="highlight-role">🚀 Frontend Developer | Problem Solver | Team Player</h3>
+          <p>
+            I’m a passionate frontend developer who loves building responsive,
+            accessible, and performant web applications. I combine creativity with
+            clean code to deliver engaging user experiences.
+          </p>
+          <ul class="highlights">
+            <li>Strong foundation in <b>HTML, CSS, JavaScript</b>, and modern frameworks.</li>
+            <li>Experience with <b>Agile</b> workflows, daily stand-ups, and sprint planning.</li>
+            <li>Proficient in integrating <b>REST APIs</b> and optimizing UI performance.</li>
+          </ul>
+          <div class="info-cards">
+            <div class="info-card">
+              <span>📧</span>
+              <a href="mailto:achaljambhulkar209@gmail.com">achaljambhulkar209@gmail.com</a>
+            </div>
+            <div class="info-card">
+              <span>📍</span>
+              <p>Nagpur, Maharashtra, India</p>
+            </div>
+          </div>
+        </div>
+        <div class="about-image">
+          <img src="assets/images/my-image.jpeg" alt="Achal Jambhulkar" />
+        </div>
+      </div>
+    </section>
+
+
+    <!-- <section id="about" class="panel about">
+      <h2>About Me</h2>
+      <p>Technically adept and detail-oriented developer with a strong foundation in Agile methodologies, and full-stack
+        concepts. Hands-on experience in designing, developing, testing, debugging, and deploying user-focused web
+        applications using HTML5, CSS3, JavaScript, MySQL, and REST APIs.
+        Proven ability to collaborate in cross-functional Agile teams, manage tasks efficiently, and deliver
+        high-quality solutions under deadlines. Seeking to contribute technical skills and problem-solving expertise as
+        a Developer.</p>
+      <ul class="info-list">
+        <li><strong>Email:</strong> <a href="mailto:achaljambhulkar209@gmail.com">achaljambhulkar209@gmail.com</a></li>
+        <li><strong>Location:</strong> Nagpur, Maharashtra, India</li>
+      </ul>
+    </section> -->
+
+    <section id="skills" class="panel skills">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div class="skill"><img src="assets/images/skill-icons/html.png" alt="HTML" /><span>HTML</span></div>
+        <div class="skill"><img src="assets/images/skill-icons/css.png" alt="CSS" /><span>CSS</span></div>
+        <div class="skill"><img src="assets/images/skill-icons/javascript.png" alt="JS" /><span>JavaScript</span></div>
+        <div class="skill"><img src="assets/images/side-icon/java.png" alt="Java" /><span>JAVA</span></div>
+        <div class="skill"><img src="assets/images/skill-icons/react.png" alt="React" /><span>React</span></div>
+        <div class="skill"><img src="assets/images/skill-icons/git.png" alt="Git" /><span>Git</span></div>
+        <div class="skill"><img src="assets/images/side-icon/mysql.png" alt="MySQL" /><span>MySQL</span></div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="panel education">
+      <h2>Education</h2>
+      <ul class="timeline">
+        <li>
+          <h3>B.Tech (Mechanical Engineering)</h3>
+          <p>PCE, Nagpur — <span class="year">2022–2026</span></p>
+        </li>
+        <li>
+          <h3>Full Stack Web Development</h3>
+          <p>Masai School, Bangalore — <span class="year">2025–2026</span></p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Achievements & Responsibilities Section -->
+    <section id="achievements" class="panel achievements">
+      <h2>Achievements & Responsibilities</h2>
+      <ul class="achievement-list">
+        <li>Successfully delivered projects in Agile sprints with daily stand-ups and Jira task tracking.</li>
+        <li>Integrated REST APIs and handled data parsing for frontend display.</li>
+        <li>Participated in code reviews and version control with GitHub.</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="panel projects">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <article class="project-card" data-images="assets\Projects\Apna_E-store\1.png,
+    assets\Projects\Apna_E-store\2.png,
+    assets\Projects\Apna_E-store\3.png,
+    assets\Projects\Apna_E-store\4.png,
+    assets\Projects\Apna_E-store\5.png,
+    assets\Projects\Apna_E-store\6.png,
+    assets\Projects\Apna_E-store\7.png">
+          <img src="assets\Projects\Apna_E-store\1.png" alt="Apna E-Store" />
+          <h3>Apna E-Store</h3>
+          <p>Clone of Reliance Digital e-commerce portal.</p>
+          <button class="open-project button" data-title="Apna E-Store" data-images="assets\Projects\Apna_E-store\1.png,
+    assets\Projects\Apna_E-store\2.png,
+    assets\Projects\Apna_E-store\3.png,
+    assets\Projects\Apna_E-store\4.png,
+    assets\Projects\Apna_E-store\5.png,
+    assets\Projects\Apna_E-store\6.png,
+    assets\Projects\Apna_E-store\7.png" data-desc="Tech Stack : HTML | CSS | JavaScript | API | JSON<br><br>
+        Apna E-store sells electronic gadgets and home appliances.<br><br>
+        <strong>Features:</strong><br>
+        • Sign up / Sign in<br>
+        • Search gadgets<br>
+        • Sort gadgets by price<br>
+        • Payment Page<br>
+        • Fully functional Admin Side<br><br>
+        <strong>Areas of responsibility:</strong><br>
+        • Added sort & filter<br>
+        • Multiple dynamic product pages<br>
+        • Admin side features<br>
+        • JSON server<br><br>
+        Collaborative project (4 members) in 5 days." data-source="https://github.com/asjambhulkar/Apna-E-store"
+            data-demo="https://nimble-cuchufli-9b10f7.netlify.app/">
+            View
+          </button>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card" data-images="assets\Projects\MailTrap\1.png,
+          assets\Projects\MailTrap\2.png,
+          assets\Projects\MailTrap\3.png,
+          assets\Projects\MailTrap\4.png,
+          assets\Projects\MailTrap\5.png,
+          assets\Projects\MailTrap\6.png">
+          <img src="assets\Projects\MailTrap\1.png" alt="Mail Trap Clone" />
+          <h3>Mail Trap Clone</h3>
+          <p>Email analysis and tracking tool.</p>
+          <button class="open-project button" data-title="Mail Trap Clone" data-images="assets\Projects\MailTrap\1.png,
+          assets\Projects\MailTrap\2.png,
+          assets\Projects\MailTrap\3.png,
+          assets\Projects\MailTrap\4.png,
+          assets\Projects\MailTrap\5.png,
+          assets\Projects\MailTrap\6.png" data-desc="Tech Stack : HTML | CSS | JavaScript<br><br>
+        Mail Trap is an application used to analyze and trace emails.<br><br>
+        <strong>Features:</strong><br>
+        • Sign up / Sign in<br>
+        • Search emails<br>
+        • Sort emails by criteria<br>
+        • Payment Page<br>
+        • Fully functional Admin Side<br><br>
+        Individual project completed in 4 days." data-source="https://github.com/asjambhulkar/MailTrap"
+            data-demo="https://resonant-praline-27d6ca.netlify.app/">
+            View
+          </button>
+        </article>
+        
+        <!-- Project 3 -->
+        <article class="project-card" data-images="assets\Projects\Automated_Auction_System\1.png,
+      assets\Projects\Automated_Auction_System\2.png,
+      assets\Projects\Automated_Auction_System\3.png">
+          <img src="assets\Projects\Automated_Auction_System\1.png" alt="Automated Auction System" />
+          <h3>Automated Auction System</h3>
+          <p>SQL Database project for online auctions.</p>
+          <button class="open-project button" data-title="Automated Auction System" data-images="assets\Projects\Automated_Auction_System\1.png,
+      assets\Projects\Automated_Auction_System\2.png,
+      assets\Projects\Automated_Auction_System\3.png" data-desc="Tech Stack : My-SQL | Java | JDBC<br><br>
+        Automated Auction System is an Application Software that is used for the buying and selling of products.<br><br>
+        <strong>Features:</strong><br>
+        • Sign up / Sign in: Admin | Buyer | Seller<br>
+        • Buy and Sell Item<br>
+        • Admin can manage buyer and seller<br>
+        • Admin can resolve dispute reports<br><br>
+        Individual project completed in 4 days." data-source="https://github.com/yourusername/Automated-Auction-System"
+            data-demo="#">
+            View
+          </button>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Modal -->
+    <div id="projectModal" class="modal" aria-hidden="true">
+      <div class="modal-content">
+        <button class="modal-close" aria-label="close">×</button>
+        <h3 id="modalTitle"></h3>
+        <img id="modalImg" src="" alt="" />
+        <div id="modalDesc" class="modal-scroll"></div>
+        <div class="modal-links">
+          <a id="sourceLink" class="button" target="_blank" rel="noopener noreferrer">Source Code</a>
+          <a id="demoLink" class="button" target="_blank" rel="noopener noreferrer">Presentation</a>
+        </div>
+      </div>
+    </div>
+
+
+    <!--     
+    <section id="projects" class="panel projects">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+
+        
+        <article class="project-card">
+          <div class="project-image-slider">
+            <img src="assets/images/my-image.jpeg" alt="Apna E-Store" />
+          </div>
+          <h3>Apna E-Store</h3>
+          <p>Clone of Reliance Digital e-commerce portal.</p>
+          <button class="open-project button" data-title="Apna E-Store"
+            data-img="assets/images/my-image.jpeg,assets/images/my-image.jpeg"
+            data-desc="Tech Stack : HTML | CSS | JavaScript | API | JSON<br><br>
+          Apna E-store sells electronic gadgets and home appliances.<br><br>
+          <strong>Features:</strong><br>
+          • Sign up / Sign in<br>
+          • Search gadgets<br>
+          • Sort gadgets by price<br>
+          • Payment Page<br>
+          • Fully functional Admin Side<br><br>
+          <strong>Areas of responsibility:</strong><br>
+          • Added sort & filter<br>
+          • Multiple dynamic product pages<br>
+          • Admin side features<br>
+          • JSON server<br><br>
+          Collaborative project (4 members) in 5 days." data-source="https://github.com/yourusername/apna-estore"
+            data-demo="https://apna-estore-demo.netlify.app">
+            View
+          </button>
+        </article>
+
+       
+        <article class="project-card">
+          <div class="project-image-slider">
+            <img src="assets/images/my-image.jpeg" alt="Mail Trap Clone" />
+          </div>
+          <h3>Mail Trap Clone</h3>
+          <p>Email analysis and tracking tool.</p>
+          <button class="open-project button" data-title="Mail Trap Clone"
+            data-img="assets/images/my-image.jpeg,assets/images/my-image.jpeg" data-desc="Tech Stack : HTML | CSS | JavaScript<br><br>
+          Mail Trap is an application used to analyze and trace emails.<br><br>
+          <strong>Features:</strong><br>
+          • Sign up / Sign in<br>
+          • Search emails<br>
+          • Sort emails by criteria<br>
+          • Payment Page<br>
+          • Fully functional Admin Side<br><br>
+          Individual project completed in 4 days." data-source="https://github.com/yourusername/mailtrap-clone"
+            data-demo="https://mailtrap-clone-demo.netlify.app">
+            View
+          </button>
+        </article>
+
+      </div>
+    </section>
+
+   
+    <div id="projectModal" class="modal" aria-hidden="true">
+      <div class="modal-content">
+        <button class="modal-close" aria-label="close">×</button>
+        <h3 id="modalTitle"></h3>
+        <img id="modalImg" src="" alt="" />
+        <div id="modalDesc" class="modal-scroll"></div>
+        <div class="modal-links">
+          <a id="sourceLink" class="button" target="_blank" rel="noopener noreferrer">Source Code</a>
+          <a id="demoLink" class="button" target="_blank" rel="noopener noreferrer">Presentation</a>
+        </div>
+      </div>
+    </div> -->
+
+
+
+    <!-- <section id="projects" class="panel projects">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+
+      
+    <article class="project-card">
+      <img src="assets/images/apna-estore.png" alt="Apna E-Store" />
+      <h3>Apna E-Store</h3>
+      <p>Clone of Reliance Digital e-commerce portal.</p>
+      <button class="open-project button" data-title="Apna E-Store" data-img="assets/images/apna-estore.png" data-desc="Tech Stack : HTML | CSS | JavaScript | API | JSON<br><br>
+        Apna E-store sells electronic gadgets and home appliances.<br><br>
+        <strong>Features:</strong><br>
+        • Sign up / Sign in<br>
+        • Search gadgets<br>
+        • Sort gadgets by price<br>
+        • Payment Page<br>
+        • Fully functional Admin Side<br><br>
+        <strong>Areas of responsibility:</strong><br>
+        • Added sort & filter<br>
+        • Multiple dynamic product pages<br>
+        • Admin side features<br>
+        • JSON server<br><br>
+        Collaborative project (4 members) in 5 days." data-source="https://github.com/yourusername/apna-estore"
+        data-demo="https://apna-estore-demo.netlify.app">
+        View
+      </button>
+    </article>
+
+    
+    <article class="project-card">
+      <img src="assets/images/mailtrap.png" alt="Mail Trap Clone" />
+      <h3>Mail Trap Clone</h3>
+      <p>Email analysis and tracking tool.</p>
+      <button class="open-project button" data-title="Mail Trap Clone" data-img="assets/images/mailtrap.png" data-desc="Tech Stack : HTML | CSS | JavaScript<br><br>
+        Mail Trap is an application used to analyze and trace emails.<br><br>
+        <strong>Features:</strong><br>
+        • Sign up / Sign in<br>
+        • Search emails<br>
+        • Sort emails by criteria<br>
+        • Payment Page<br>
+        • Fully functional Admin Side<br><br>
+        Individual project completed in 4 days." data-source="https://github.com/yourusername/mailtrap-clone"
+        data-demo="https://mailtrap-clone-demo.netlify.app">
+        View
+      </button>
+    </article>
+
+    </div>
+    </section>
+
+  
+    <div id="projectModal" class="modal" aria-hidden="true">
+      <div class="modal-content">
+        <button class="modal-close" aria-label="close">×</button>
+        <h3 id="modalTitle"></h3>
+        <img id="modalImg" src="" alt="" />
+        <div id="modalDesc" class="modal-scroll"></div>
+        <div class="modal-links">
+          <a id="sourceLink" class="button" target="_blank" rel="noopener noreferrer">Source Code</a>
+          <a id="demoLink" class="button" target="_blank" rel="noopener noreferrer">Presentation</a>
+        </div>
+      </div>
+    </div> -->
+
+
+    <!-- <section id="projects" class="panel projects">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <img src="assets/images/hyvatech.png" alt="HyvaTech" />
+          <h3>MAILTRAP</h3>
+          <p>Mail Trap is an application used to analyze mail and a tool for
+            tracing the email from every account.</p>
+          <button class="open-project button" data-title="MAILTRAP" data-img="assets/images/hyvatech.png">View</button>
+        </article>
+        <article class="project-card">
+          <img src="assets/images/azad-uni.png" alt="Azad Uni" />
+          <h3>Azad University</h3>
+          <p>University information portal mockup.</p>
+          <button class="open-project button" data-title="Azad University"
+            data-img="assets/images/azad-uni.png">View</button>
+        </article>
+        <article class="project-card">
+          <img src="assets/images/i4twins.jpeg" alt="i4Twins" />
+          <h3>i4Twins</h3>
+          <p>Design + frontend implementation.</p>
+          <button class="open-project button" data-title="i4Twins" data-img="assets/images/i4twins.jpeg">View</button>
+        </article>
+      </div>
+    </section> -->
+
+    <section id="contact" class="panel contact">
+      <h2>Contact</h2>
+      <p>I'm open to work — reach out for freelance or full-time opportunities.</p>
+      <form action="https://formspree.io/f/mjkozwbq" method="POST" class="contact-form">
+        <label>
+          Name:
+          <input type="text" name="name" required />
+        </label>
+        <label>
+          Email:
+          <input type="email" name="_replyto" required />
+        </label>
+        <label>
+          Message:
+          <textarea name="message" rows="5" required></textarea>
+        </label>
+        <button type="submit" target="_blank">Send</button>
+      </form>
+      <!-- <form id="contactForm" class="contact-form">
+        <input name="name" placeholder="Your name" required />
+        <input name="email" type="email" placeholder="Your email" required />
+        <textarea name="message" placeholder="Message" required></textarea>
+        <button class="button" type="submit">Send</button>
+      </form> -->
+      <div class="socials">
+        <!-- LinkedIn -->
+        <a href="https://www.linkedin.com/in/achal-jambhulkar-4785162a8" class="social-card" title="LinkedIn"
+          target="_blank" rel="noopener noreferrer">
+          <img src="assets/images/side-icon/linkedin.png" alt="linkedin" />
+        </a>
+
+        <!-- Phone -->
+        <a href="tel:+917972126910" class="social-card" title="Phone">
+          <img src="assets/images/side-icon/phone.png" alt="phone" />
+        </a>
+
+        <!-- Telegram -->
+        <a href="https://t.me/YourTelegramUsername" class="social-card" title="Telegram" target="_blank"
+          rel="noopener noreferrer">
+          <img src="assets/images/side-icon/telegram.png" alt="telegram" />
+        </a>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- <div id="projectModal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <button class="modal-close" aria-label="close">×</button>
+      <h3 id="modalTitle"></h3>
+      <img id="modalImg" src="" alt="" />
+      <p id="modalDesc">Project details go here.</p>
+    </div>
+  </div> -->
+
+  <footer class="site-footer">
+    <p>© 2025 Achal Jambhulkar — Built with HTML/CSS/JS</p>
+    <p id="visitCounter"></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
